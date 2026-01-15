@@ -1,0 +1,415 @@
+Initial conditions of the battlefield:
+
+Battleship:
+Position: (261, 892)
+Type: 0
+Max Velocity: 176
+Vertical Angle: 22
+
+Escort Ships:
+Escort Ship 1:
+Position: (338, 229)
+Type: 2
+Max Velocity: 71
+Min Velocity: 0
+Max Angle: 34
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 2:
+Position: (885, 420)
+Type: 4
+Max Velocity: 72
+Min Velocity: 0
+Max Angle: 32
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 3:
+Position: (844, 399)
+Type: 2
+Max Velocity: 99
+Min Velocity: 0
+Max Angle: 31
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 4:
+Position: (338, 246)
+Type: 3
+Max Velocity: 58
+Min Velocity: 0
+Max Angle: 57
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 5:
+Position: (113, 569)
+Type: 4
+Max Velocity: 64
+Min Velocity: 0
+Max Angle: 68
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 6:
+Position: (850, 555)
+Type: 0
+Max Velocity: 58
+Min Velocity: 0
+Max Angle: 51
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 7:
+Position: (68, 44)
+Type: 0
+Max Velocity: 74
+Min Velocity: 0
+Max Angle: 51
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 8:
+Position: (614, 686)
+Type: 1
+Max Velocity: 97
+Min Velocity: 0
+Max Angle: 26
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 9:
+Position: (693, 133)
+Type: 3
+Max Velocity: 62
+Min Velocity: 0
+Max Angle: 53
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 10:
+Position: (262, 234)
+Type: 1
+Max Velocity: 53
+Min Velocity: 0
+Max Angle: 27
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 11:
+Position: (479, 948)
+Type: 0
+Max Velocity: 87
+Min Velocity: 0
+Max Angle: 58
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 12:
+Position: (630, 131)
+Type: 1
+Max Velocity: 59
+Min Velocity: 0
+Max Angle: 20
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 13:
+Position: (137, 564)
+Type: 3
+Max Velocity: 85
+Min Velocity: 0
+Max Angle: 68
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 14:
+Position: (921, 542)
+Type: 3
+Max Velocity: 51
+Min Velocity: 0
+Max Angle: 27
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 15:
+Position: (113, 371)
+Type: 1
+Max Velocity: 95
+Min Velocity: 0
+Max Angle: 57
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 16:
+Position: (861, 483)
+Type: 2
+Max Velocity: 82
+Min Velocity: 0
+Max Angle: 61
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 17:
+Position: (469, 131)
+Type: 4
+Max Velocity: 93
+Min Velocity: 0
+Max Angle: 31
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 18:
+Position: (992, 637)
+Type: 4
+Max Velocity: 65
+Min Velocity: 0
+Max Angle: 69
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 19:
+Position: (83, 706)
+Type: 1
+Max Velocity: 63
+Min Velocity: 0
+Max Angle: 65
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 20:
+Position: (767, 590)
+Type: 0
+Max Velocity: 50
+Min Velocity: 0
+Max Angle: 49
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 21:
+Position: (64, 987)
+Type: 3
+Max Velocity: 54
+Min Velocity: 0
+Max Angle: 27
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 22:
+Position: (961, 241)
+Type: 1
+Max Velocity: 50
+Min Velocity: 0
+Max Angle: 29
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 23:
+Position: (67, 987)
+Type: 3
+Max Velocity: 73
+Min Velocity: 0
+Max Angle: 55
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 24:
+Position: (140, 679)
+Type: 2
+Max Velocity: 73
+Min Velocity: 0
+Max Angle: 33
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 25:
+Position: (819, 470)
+Type: 1
+Max Velocity: 94
+Min Velocity: 0
+Max Angle: 60
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 26:
+Position: (644, 340)
+Type: 1
+Max Velocity: 72
+Min Velocity: 0
+Max Angle: 57
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 27:
+Position: (701, 588)
+Type: 2
+Max Velocity: 98
+Min Velocity: 0
+Max Angle: 34
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 28:
+Position: (763, 358)
+Type: 2
+Max Velocity: 75
+Min Velocity: 0
+Max Angle: 32
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 29:
+Position: (160, 579)
+Type: 1
+Max Velocity: 85
+Min Velocity: 0
+Max Angle: 26
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 30:
+Position: (856, 380)
+Type: 2
+Max Velocity: 62
+Min Velocity: 0
+Max Angle: 48
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 31:
+Position: (249, 362)
+Type: 2
+Max Velocity: 63
+Min Velocity: 0
+Max Angle: 46
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 32:
+Position: (728, 551)
+Type: 0
+Max Velocity: 58
+Min Velocity: 0
+Max Angle: 22
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 33:
+Position: (490, 863)
+Type: 1
+Max Velocity: 74
+Min Velocity: 0
+Max Angle: 45
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 34:
+Position: (337, 807)
+Type: 2
+Max Velocity: 67
+Min Velocity: 0
+Max Angle: 49
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 35:
+Position: (493, 412)
+Type: 2
+Max Velocity: 51
+Min Velocity: 0
+Max Angle: 22
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 36:
+Position: (515, 565)
+Type: 1
+Max Velocity: 71
+Min Velocity: 0
+Max Angle: 21
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 37:
+Position: (800, 414)
+Type: 3
+Max Velocity: 63
+Min Velocity: 0
+Max Angle: 45
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 38:
+Position: (54, 117)
+Type: 3
+Max Velocity: 97
+Min Velocity: 0
+Max Angle: 33
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 39:
+Position: (301, 171)
+Type: 3
+Max Velocity: 93
+Min Velocity: 0
+Max Angle: 64
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 40:
+Position: (105, 655)
+Type: 2
+Max Velocity: 51
+Min Velocity: 0
+Max Angle: 54
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 41:
+Position: (693, 568)
+Type: 1
+Max Velocity: 63
+Min Velocity: 0
+Max Angle: 46
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 42:
+Position: (972, 458)
+Type: 1
+Max Velocity: 60
+Min Velocity: 0
+Max Angle: 21
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 43:
+Position: (597, 805)
+Type: 4
+Max Velocity: 100
+Min Velocity: 0
+Max Angle: 26
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 44:
+Position: (63, 474)
+Type: 3
+Max Velocity: 65
+Min Velocity: 0
+Max Angle: 49
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Escort Ship 45:
+Position: (941, 590)
+Type: 2
+Max Velocity: 64
+Min Velocity: 0
+Max Angle: 32
+Min Angle: 0
+Hit: No
+Time to Hit: 0.00
+Battleship B is not going to sink in this scenario.

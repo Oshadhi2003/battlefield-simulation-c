@@ -1,0 +1,40 @@
+Initial conditions of the battlefield:
+
+Battleship:
+Position: (5, 12)
+Type: 0
+Max Velocity: 153
+
+Escort Ships:
+Escort Ship 1:
+Position: (6, 22)
+Type: 0
+Max Velocity: 68
+Min Velocity: 0
+Max Angle: 35
+Min Angle: 0
+Escort Ship 2:
+Position: (8, 4)
+Type: 2
+Max Velocity: 73
+Min Velocity: 0
+Max Angle: 41
+Min Angle: 0
+Escort Ship 3:
+Position: (11, 11)
+Type: 0
+Max Velocity: 87
+Min Velocity: 0
+Max Angle: 54
+Min Angle: 0
+Escort Ship 4:
+Position: (7, 3)
+Type: 0
+Max Velocity: 57
+Min Velocity: 0
+Max Angle: 62
+Min Angle: 0
+
+Final conditions of the battlefield:
+Number of escort ships hit by battleship B: 4
+Time to end the battle: 0.200998

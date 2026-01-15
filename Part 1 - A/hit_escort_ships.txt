@@ -1,0 +1,6 @@
+Details of escort ships hit by battleship B:
+Index	Time to Hit
+1	0.200998
+2	0.170880
+3	0.121655
+4	0.184391

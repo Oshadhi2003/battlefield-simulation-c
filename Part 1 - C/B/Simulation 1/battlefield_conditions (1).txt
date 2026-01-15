@@ -1,0 +1,29 @@
+Initial conditions of the battlefield:
+
+Battleship:
+Position: (33, 3)
+Type: 1
+Max Velocity: 187
+
+Escort Ships:
+Escort Ship 1:
+Position: (0, 32)
+Type: 0
+Max Velocity: 61
+Min Velocity: 0
+Max Angle: 24
+Min Angle: 0
+Escort Ship 2:
+Position: (10, 25)
+Type: 4
+Max Velocity: 66
+Min Velocity: 0
+Max Angle: 22
+Min Angle: 0
+Escort Ship 3:
+Position: (8, 20)
+Type: 4
+Max Velocity: 80
+Min Velocity: 0
+Max Angle: 23
+Min Angle: 0
